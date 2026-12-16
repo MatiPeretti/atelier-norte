@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solicitar Visita - Atelier Norte</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header id="arriba">
+    <div class="contenedor contenedor-header">
+      <p class="logo">Atelier Norte</p>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="artistas.html">Artistas</a></li>
+          <li><a href="exposicion.html">Exposición actual</a></li>
+          <li><a href="visita.html" class="actual">Solicitar visita</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section class="seccion-formulario">
+      <h1>Solicitar visita guiada</h1>
+      <p id="saludo-cookie"></p>
+      <p>Completá tus datos para coordinar una visita grupal o escolar guiada por el equipo de la galería.</p>
+
+      <form id="form-visita" class="formulario-contacto" novalidate>
+        <div class="campo">
+          <label for="nombre-visita">Nombre y apellido:</label>
+          <input type="text" id="nombre-visita" name="nombre">
+        </div>
+
+        <div class="campo">
+          <label for="correo-visita">Correo electrónico:</label>
+          <input type="email" id="correo-visita" name="correo">
+        </div>
+
+        <div class="campo">
+          <label for="fecha-visita">Fecha deseada:</label>
+          <input type="date" id="fecha-visita" name="fecha">
+        </div>
+
+        <div class="campo">
+          <label for="cantidad-personas">Cantidad de visitantes (1 a 15):</label>
+          <input type="number" id="cantidad-personas" name="personas" min="1" max="15">
+        </div>
+
+        <div class="campo-checkbox">
+          <input type="checkbox" id="acepto-horarios" name="acepto">
+          <label for="acepto-horarios">Acepto los horarios de la galería (martes a sábado de 14 a 20 h)</label>
+        </div>
+
+        <button type="submit" class="boton-enviar">Enviar solicitud</button>
+      </form>
+
+      <div id="confirmacion" class="caja-confirmacion"></div>
+      <pre id="pedido-json"></pre>
+    </section>
+  </main>
+
+  <footer>
+    <address>
+      <p>Atelier Norte — Independencia 1347, Firmat.</p>
+      <p>Teléfono: (011) 4555-0199 | Correo: info@ateliernorte.com</p>
+    </address>
+    <p><a href="#arriba">Volver arriba</a></p>
+    <p>© 2026 Atelier Norte. Sitio con fines educativos.</p>
+  </footer>
+
+  <script src="js/visita.js"></script>
+</body>
+</html>

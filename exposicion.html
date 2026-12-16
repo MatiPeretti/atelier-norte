@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exposición Actual - Atelier Norte</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header id="arriba">
+    <div class="contenedor contenedor-header">
+      <p class="logo">Atelier Norte</p>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="artistas.html">Artistas</a></li>
+          <li><a href="exposicion.html" class="actual">Exposición actual</a></li>
+          <li><a href="visita.html">Solicitar visita</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    
+    <!-- Texto curatorial -->
+    <section>
+      <h1>Exposición: Materias Visibles</h1>
+      <p>La muestra colectiva <em>Materias Visibles</em> reúne la producción reciente de cuatro artistas de nuestra región, poniendo en diálogo disciplinas tradicionales como el óleo, el grabado en relieve, la alfarería manual y la fotografía analógica.</p>
+      <p>A través de estas obras, la exhibición invita a reflexionar sobre los tiempos lentos de la creación material en contraposición a la velocidad visual contemporánea. La rugosidad del lienzo, la densidad de la arcilla y el grano fotográfico se presentan no como meros soportes, sino como protagonistas discursivos.</p>
+      <p>Curaduría a cargo del equipo de Atelier Norte. Muestra abierta al público de martes a sábados con entrada libre y gratuita.</p>
+    </section>
+
+    <!-- Galería con filtros por técnica -->
+    <section>
+      <h2>Galería de obras</h2>
+
+      <div class="barra-filtros">
+        <button type="button" class="boton-filtro filtro-activo" data-filtro="Todas">Todas</button>
+        <button type="button" class="boton-filtro" data-filtro="Pintura">Pintura</button>
+        <button type="button" class="boton-filtro" data-filtro="Fotografía">Fotografía</button>
+        <button type="button" class="boton-filtro" data-filtro="Cerámica">Cerámica</button>
+        <button type="button" class="boton-filtro" data-filtro="Grabado">Grabado</button>
+      </div>
+      <p id="resultado-filtro"></p>
+      
+      <div class="galeria-obras">
+
+        <figure class="obra-item" data-tecnica="Pintura">
+          <img src="img/obra1.jpg" alt="Pintura al óleo con paisaje ribereño al atardecer">
+          <figcaption>
+            <strong>Horizonte del Litoral</strong> (2024)<br>
+            Lucía Méndez — Óleo sobre lienzo
+          </figcaption>
+        </figure>
+
+        <figure class="obra-item" data-tecnica="Fotografía">
+          <img src="img/obra2.jpg" alt="Fotografía analógica en blanco y negro de una estación de tren">
+          <figcaption>
+            <strong>Sombra Ferroviaria</strong> (2023)<br>
+            Esteban Rossi — Fotografía analógica
+          </figcaption>
+        </figure>
+
+        <figure class="obra-item" data-tecnica="Cerámica">
+          <img src="img/obra3.jpg" alt="Escultura de cerámica esmaltada en tono verde">
+          <figcaption>
+            <strong>Vaso Ceremonial</strong> (2024)<br>
+            Camila Varela — Cerámica en gres
+          </figcaption>
+        </figure>
+
+        <figure class="obra-item" data-tecnica="Pintura">
+          <img src="img/obra4.jpg" alt="Composición pictórica abstracta con empaste y colores vivos">
+          <figcaption>
+            <strong>Erosión Urbana</strong> (2025)<br>
+            Lucía Méndez — Pintura acrílica
+          </figcaption>
+        </figure>
+
+        <figure class="obra-item" data-tecnica="Grabado">
+          <img src="img/obra5.jpg" alt="Lámina de ilustración botánica grabada sobre papel claro">
+          <figcaption>
+            <strong>Flora Nocturna</strong> (2023)<br>
+            Matías Benítez — Xilografía
+          </figcaption>
+        </figure>
+
+        <figure class="obra-item" data-tecnica="Fotografía">
+          <img src="img/obra6.jpg" alt="Fotografía arquitectónica en escala de grises de balcones y sombras">
+          <figcaption>
+            <strong>Geometría Habitada</strong> (2024)<br>
+            Esteban Rossi — Gelatina de plata
+          </figcaption>
+        </figure>
+
+        <figure class="obra-item" data-tecnica="Cerámica">
+          <img src="img/obra7.jpg" alt="Cuenco artesanal de arcilla cocida y cerámica">
+          <figcaption>
+            <strong>Cuenco Primario</strong> (2024)<br>
+            Camila Varela — Arcilla roja
+          </figcaption>
+        </figure>
+
+        <figure class="obra-item" data-tecnica="Grabado">
+          <img src="img/obra8.jpg" alt="Estampa gráfica con trabajo de texturas y líneas">
+          <figcaption>
+            <strong>Marea Urbana</strong> (2025)<br>
+            Matías Benítez — Aguafuerte sobre papel
+          </figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- Listado dinámico cargado desde data/obras.xml -->
+    <section>
+      <h2>Listado de catálogo (XML)</h2>
+      <div id="catalogo-xml"></div>
+    </section>
+
+    <!-- Tabla completa con thead, tbody y scope -->
+    <section>
+      <h2>Catálogo de obras en exhibición</h2>
+
+      <table class="tabla-obras">
+        <caption>Listado técnico de piezas para consulta</caption>
+        <thead>
+          <tr>
+            <th scope="col">Título</th>
+            <th scope="col">Artista</th>
+            <th scope="col">Año</th>
+            <th scope="col">Técnica</th>
+            <th scope="col">Precio de consulta</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Horizonte del Litoral</td>
+            <td>Lucía Méndez</td>
+            <td>2024</td>
+            <td>Óleo sobre lienzo</td>
+            <td>Consultar en galería</td>
+          </tr>
+          <tr>
+            <td>Sombra Ferroviaria</td>
+            <td>Esteban Rossi</td>
+            <td>2023</td>
+            <td>Fotografía analógica</td>
+            <td>Disponible para tirada limitada</td>
+          </tr>
+          <tr>
+            <td>Vaso Ceremonial</td>
+            <td>Camila Varela</td>
+            <td>2024</td>
+            <td>Cerámica en gres</td>
+            <td>Colección privada</td>
+          </tr>
+          <tr>
+            <td>Erosión Urbana</td>
+            <td>Lucía Méndez</td>
+            <td>2025</td>
+            <td>Pintura acrílica</td>
+            <td>Consultar en galería</td>
+          </tr>
+          <tr>
+            <td>Flora Nocturna</td>
+            <td>Matías Benítez</td>
+            <td>2023</td>
+            <td>Xilografía</td>
+            <td>Disponible</td>
+          </tr>
+          <tr>
+            <td>Geometría Habitada</td>
+            <td>Esteban Rossi</td>
+            <td>2024</td>
+            <td>Gelatina de plata</td>
+            <td>Consultar en galería</td>
+          </tr>
+          <tr>
+            <td>Cuenco Primario</td>
+            <td>Camila Varela</td>
+            <td>2024</td>
+            <td>Arcilla roja</td>
+            <td>Disponible</td>
+          </tr>
+          <tr>
+            <td>Marea Urbana</td>
+            <td>Matías Benítez</td>
+            <td>2025</td>
+            <td>Aguafuerte sobre papel</td>
+            <td>Consultar en galería</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <footer>
+    <address>
+      <p>Atelier Norte — Independencia 1347, Firmat.</p>
+      <p>Teléfono: (011) 4555-0199 | Correo: info@ateliernorte.com</p>
+    </address>
+    <p><a href="#arriba">Volver arriba</a></p>
+    <p>© 2026 Atelier Norte. Fotografías tomadas de bancos de imágenes libres (Unsplash / Pexels).</p>
+  </footer>
+
+  <script src="js/catalogo.js"></script>
+</body>
+</html>
