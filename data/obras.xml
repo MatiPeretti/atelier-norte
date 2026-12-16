@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo galeria="Atelier Norte">
+  <obra anio="2024">
+    <titulo>Horizonte del Litoral</titulo>
+    <artista>Lucía Méndez</artista>
+    <tecnica>Pintura</tecnica>
+  </obra>
+  <obra anio="2023">
+    <titulo>Sombra Ferroviaria</titulo>
+    <artista>Esteban Rossi</artista>
+    <tecnica>Fotografía</tecnica>
+  </obra>
+  <obra anio="2024">
+    <titulo>Vaso Ceremonial</titulo>
+    <artista>Camila Varela</artista>
+    <tecnica>Cerámica</tecnica>
+  </obra>
+  <obra anio="2023">
+    <titulo>Flora Nocturna</titulo>
+    <artista>Matías Benítez</artista>
+    <tecnica>Grabado</tecnica>
+  </obra>
+</catalogo>
